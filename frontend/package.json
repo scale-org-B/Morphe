@@ -38,7 +38,7 @@
     "@mantine/dates": "^9.5.1",
     "@mantine/dropzone": "^9.5.1",
     "@mantine/hooks": "^9.5.1",
-    "@mui/icons-material": "^9.3.1",
+    "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.0.0",
     "@posthog/react": "^1.8.2",
     "@reactour/tour": "^3.8.0",
